@@ -1,7 +1,6 @@
 {
   "name": "Teyvautica",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.5.0",
-  "author": "Shadow Garden",
-  "description": "A multi-palette theme with callouts, note CSS classes and transparent surfaces."
+  "author": "Shadow Garden"
 }
